@@ -1,0 +1,28 @@
+# Python Virtual Environment
+.venv/
+env/
+
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# IDE-specific files (e.g., VS Code)
+.vscode/
+
+# Configuration files with secrets (DO NOT UPLOAD API KEYS)
+.env
+
+# Folders for the LLM and its downloaded components
+# The model files are large and should not be uploaded to GitHub
+ibm-granite/
+huggingface/
+.cache/
+
+# Local data and log files
+data/
+logs/
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db

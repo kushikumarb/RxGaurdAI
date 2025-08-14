@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+pandas
+numpy
+requests
+huggingface_hub
+streamlit
+rapidfuzz
+pydantic
+rapidfuzz
+dotenv 
+huggingface_hub
+fastapi
+streamlit
+pytest
